@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "extract": "node scripts/extract-links.js",
     "screenshots": "node scripts/take-screenshots.js",
-    "prepare-data": "node scripts/prepare.js"
+    "prepare-data": "node scripts/prepare.js",
+    "scrape": "node scripts/scrape-site.js"
   },
   "dependencies": {
     "@xyflow/react": "^12",
