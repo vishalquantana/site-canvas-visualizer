@@ -1,0 +1,16 @@
+{
+  "url": "https://quantana.com.au",
+  "screenshotViewport": { "width": 1280, "height": 800 },
+  "groups": {
+    "root": { "color": "#f59e0b", "match": "/" },
+    "services": { "color": "#6366f1", "match": "/services/*" },
+    "ai": { "color": "#10b981", "match": "/ai/*" },
+    "case-studies": { "color": "#f97316", "match": "/case-studies/*" },
+    "about": { "color": "#ec4899", "match": "/about/*" },
+    "blog": { "color": "#ef4444", "match": "/blog/*" },
+    "team": { "color": "#a855f7", "match": "/bhavik,/chris,/donna,/alice,/qsquad" },
+    "legal": { "color": "#6b7280", "match": "/privacy-policy,/terms-and-conditions,/return-refund-policy" },
+    "contact": { "color": "#14b8a6", "match": "/contact/*" },
+    "careers": { "color": "#84cc16", "match": "/careers/*" }
+  }
+}
