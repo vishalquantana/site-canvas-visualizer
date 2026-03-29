@@ -1,0 +1,114 @@
+.page-node {
+  width: 220px;
+  background: #1a1a2e;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #2a2a4e;
+  cursor: pointer;
+  transition: box-shadow 0.2s, opacity 0.2s, border-color 0.2s;
+  position: relative;
+}
+
+.page-node:hover {
+  border-color: var(--node-color, #6b7280);
+  box-shadow: 0 0 20px color-mix(in srgb, var(--node-color, #6b7280) 30%, transparent);
+}
+
+.page-node.dimmed {
+  opacity: 0.2;
+}
+
+.page-node__screenshot {
+  width: 220px;
+  height: 138px;
+  overflow: hidden;
+  background: #12121a;
+  position: relative;
+}
+
+.page-node__screenshot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+  display: block;
+}
+
+.page-node__screenshot iframe {
+  width: 1280px;
+  height: 800px;
+  transform: scale(0.172);
+  transform-origin: top left;
+  border: none;
+  pointer-events: none;
+}
+
+.page-node__screenshot iframe.interactive {
+  pointer-events: auto;
+}
+
+.page-node__toggle {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 24px;
+  height: 24px;
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid #444;
+  border-radius: 4px;
+  color: #ccc;
+  font-size: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: background 0.15s;
+}
+
+.page-node__toggle:hover {
+  background: rgba(60, 60, 100, 0.9);
+  color: white;
+}
+
+.page-node__info {
+  padding: 8px 10px;
+  border-top: 2px solid var(--node-color, #6b7280);
+}
+
+.page-node__title {
+  font-size: 11px;
+  font-weight: 600;
+  color: #e0e0e0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 4px;
+}
+
+.page-node__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.page-node__group {
+  font-size: 9px;
+  color: var(--node-color, #6b7280);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.page-node__badges {
+  display: flex;
+  gap: 6px;
+}
+
+.page-node__badge {
+  font-size: 9px;
+  color: #888;
+}
+
+.page-node__badge span {
+  color: #bbb;
+}
